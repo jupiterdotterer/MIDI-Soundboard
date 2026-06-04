@@ -1,0 +1,400 @@
+{
+  "num_pages": 4,
+  "pads": [
+    {
+      "sound_file": "C:/Users/dotte/Documents/code/soundboard/sounds/arbees.ogg",
+      "midi_note": 48,
+      "volume": 1.0,
+      "display_name": "arbees"
+    },
+    {
+      "sound_file": "C:/Users/dotte/Documents/code/soundboard/sounds/oh no.ogg",
+      "midi_note": 49,
+      "volume": 1.0,
+      "display_name": "oh no"
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    },
+    {
+      "sound_file": null,
+      "midi_note": null,
+      "volume": 1.0,
+      "display_name": ""
+    }
+  ],
+  "midi_device_name": "Launchkey Mini MK3 MIDI 0",
+  "speaker_device_index": 18,
+  "speaker_device_name": "Speakers (Realtek(R) Audio)",
+  "cable_device_index": 21,
+  "cable_device_name": "CABLE Input (VB-Audio Virtual Cable)",
+  "mic_device_index": 24,
+  "mic_device_name": "Microphone (Yeti Stereo Microphone)",
+  "mic_volume": 1.0,
+  "master_volume": 0.8,
+  "run_on_startup": false,
+  "minimize_to_tray": true
+}
